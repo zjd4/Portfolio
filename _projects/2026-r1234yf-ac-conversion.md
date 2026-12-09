@@ -4,10 +4,9 @@ title: Automotive A/C Conversion from R-134a to R-1234yf
 description: Vapor-compression refrigeration cycle redesign and thermodynamic evaluation
 technologies:
 - Thermodynamics
-- Vapor-Compression Cycles
+- Refrigeration Cycles
 - Refrigerant Property Tables
-- Engineering Analysis
-featured: true   # change to false to show only the three newest projects on your home page
+featured: false   # change to false to show only the three newest projects on your home page
 image: /assets/images/r1234yf-hero.png
 imagealt: Horizontal bar chart showing percent changes across the six Part C refrigeration cycle performance metrics when converting from R-134a to R-1234yf
 ---
